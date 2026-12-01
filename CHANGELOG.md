@@ -2,6 +2,11 @@
 
 All notable changes to this project are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [semantic versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+- bezel-charts is pinned to exactly 1.12.0 instead of a minimum version. The checks redraw every chart and compare it byte for byte, so a new Bezel Charts release could fail them on unrelated pull requests. Future upgrades come as a Dependabot pull request, with the charts redrawn on that branch before merging.
+
 ## [1.1.0] - 2026-11-27
 
 Forecasts are now fan charts, drawn with the new bands option in Bezel Charts 1.12.0.
