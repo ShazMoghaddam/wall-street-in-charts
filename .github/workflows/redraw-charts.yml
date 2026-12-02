@@ -1,0 +1,30 @@
+name: Redraw charts
+
+# A new version of bezel-charts can change how the charts look, which fails the checks (ci.yml) until
+# they're redrawn. On Dependabot's pull requests this redraws them, commits them to the same pull request and
+# runs the checks again on that commit. It stops without committing if anything other than the charts changes.
+# It can also be run by hand from the Actions tab: pick your branch under "Use workflow from". It never commits
+# to main. The workflow itself lives in Bezel Charts, so a fix there reaches every project that uses it.
+on:
+  pull_request:
+    paths: ["pyproject.toml"]
+  workflow_dispatch:
+
+concurrency:
+  group: redraw-charts-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  redraw:
+    uses: ShazMoghaddam/bezel-charts/.github/workflows/redraw-charts.yml@v1.12.1
+    permissions:
+      contents: write # to commit the redrawn charts
+      actions: write # to run the checks on that commit
+    with:
+      build: |
+        python models/run.py
+        python findings/build.py
+      chart-paths: charts docs/charts
+      install: pip install -e .
+      python-version: "3.12"
+      checks-workflow: ci.yml

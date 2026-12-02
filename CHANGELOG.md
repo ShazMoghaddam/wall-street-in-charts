@@ -6,6 +6,9 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ### Changed
 - bezel-charts is pinned to exactly 1.12.0 instead of a minimum version. The checks redraw every chart and compare it byte for byte, so a new Bezel Charts release could fail them on unrelated pull requests. Future upgrades come as a Dependabot pull request, with the charts redrawn on that branch before merging.
+- New Redraw charts workflow: on Dependabot's pull requests it redraws the charts, commits them to the same pull request and runs the checks again. It stops without committing if anything other than the charts changes. It uses the shared workflow from Bezel Charts 1.12.1, so a fix there reaches every project.
+- Dependabot now gives bezel-charts a pull request of its own, checked monthly, and groups the other packages and the GitHub Actions.
+- The checks can be run by hand from the Actions tab.
 
 ## [1.1.0] - 2026-11-27
 

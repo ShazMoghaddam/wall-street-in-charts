@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   pull_request:
+  # Lets the checks be started by hand from the Actions tab. The Redraw charts workflow also uses it to
+  # check the charts it commits, as a commit made by a workflow doesn't start other workflows by itself.
+  workflow_dispatch:
 
 permissions:
   contents: read

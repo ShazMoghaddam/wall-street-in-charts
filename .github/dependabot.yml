@@ -1,14 +1,28 @@
 version: 2
 updates:
+  # Python packages, checked once a month.
+  # bezel-charts gets a pull request of its own, as a new version can change how the charts look. The Redraw
+  # charts workflow redraws them on that pull request, so it passes without any work by hand.
+  # Everything else (pandas, NumPy and the test tools) comes together in one pull request.
   - package-ecosystem: pip
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
+    labels: ["dependencies"]
     groups:
+      bezel-charts:
+        patterns: ["bezel-charts"]
       python:
         patterns: ["*"]
+        exclude-patterns: ["bezel-charts"]
 
+  # The GitHub Actions in the workflows, in one pull request a month. This includes the Bezel Charts
+  # workflow that Redraw charts uses, so it moves forward with each Bezel Charts release.
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
+    labels: ["dependencies"]
+    groups:
+      github-actions:
+        patterns: ["*"]
