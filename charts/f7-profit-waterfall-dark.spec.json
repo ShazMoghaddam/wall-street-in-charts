@@ -1,0 +1,40 @@
+{
+  "options": {
+    "color": [
+      "#5EE6C8",
+      "#F675A8",
+      "#9FA1FF"
+    ],
+    "decimals": 1,
+    "heading": "Who gained and lost profit, 2021 to 2023",
+    "height": 340,
+    "labels": [
+      "2021 profit",
+      "Goldman",
+      "Morgan Stanley",
+      "State Street",
+      "BlackRock",
+      "JPMorgan",
+      "2023 profit"
+    ],
+    "prefix": "$",
+    "suffix": "bn",
+    "theme": "dark",
+    "totals": [
+      "2021 profit",
+      "2023 profit"
+    ],
+    "values": [
+      93.6,
+      -13.1,
+      -5.9,
+      -0.7,
+      -0.4,
+      1.2,
+      0
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "waterfall"
+}

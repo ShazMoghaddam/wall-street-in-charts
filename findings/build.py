@@ -617,7 +617,7 @@ def main() -> None:
     alts: dict[str, str] = {}
     for name, themes in C.build_all().items():
         for theme, chart in themes.items():
-            chart.save(str(CHARTS / f"{name}-{theme}.svg"))
+            chart.save(str(CHARTS / f"{name}-{theme}.svg"), spec=True)
         alts[name] = C.ALTS.get(name, themes["light"].alt)
     print(f"wrote {len(alts) * 2} charts to charts/")
 

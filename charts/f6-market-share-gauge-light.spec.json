@@ -1,0 +1,24 @@
+{
+  "options": {
+    "color": [
+      "#6E70F0"
+    ],
+    "decimals": 1,
+    "goal": 14.9,
+    "heading": "Big Three combined · end of 2025 · mark = 2015",
+    "height": 300,
+    "labels": [
+      "of US public company shares"
+    ],
+    "max": 30,
+    "min": 0,
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      18.6
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "gauge"
+}

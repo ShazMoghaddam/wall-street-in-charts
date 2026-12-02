@@ -1,0 +1,28 @@
+{
+  "options": {
+    "centerLabel": "Revenue",
+    "color": [
+      "#E2508C",
+      "#16A884",
+      "#D99A0E"
+    ],
+    "decimals": 1,
+    "heading": "Goldman · 2025 revenue",
+    "labels": [
+      "Markets",
+      "Wealth",
+      "Lending"
+    ],
+    "prefix": "$",
+    "suffix": "bn",
+    "theme": "light",
+    "values": [
+      41.5,
+      16.7,
+      0.2
+    ],
+    "width": 300
+  },
+  "spec": "bezel-charts/1",
+  "type": "donut"
+}

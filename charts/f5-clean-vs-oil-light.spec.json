@@ -1,0 +1,68 @@
+{
+  "options": {
+    "color": [
+      "#16A884",
+      "#5C5470"
+    ],
+    "heading": "Big Three · clean energy (bars) vs oil, gas and coal (line) · $bn",
+    "height": 340,
+    "labels": [
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "line": [
+      [
+        221,
+        309,
+        315,
+        257,
+        270,
+        178,
+        289,
+        442,
+        416,
+        428,
+        452
+      ]
+    ],
+    "lineDecimals": 0,
+    "linePrefix": "$",
+    "lineSeries": [
+      "Oil, gas and coal"
+    ],
+    "lineSuffix": "bn",
+    "prefix": "$",
+    "series": [
+      "Clean energy"
+    ],
+    "suffix": "bn",
+    "theme": "light",
+    "values": [
+      [
+        1.8,
+        1.5,
+        2.8,
+        3,
+        5.1,
+        24.4,
+        24.5,
+        27.4,
+        21.1,
+        15.4,
+        21.8
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "combo"
+}

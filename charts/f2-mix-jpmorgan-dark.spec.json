@@ -1,0 +1,28 @@
+{
+  "options": {
+    "centerLabel": "Revenue",
+    "color": [
+      "#F675A8",
+      "#5EE6C8",
+      "#FFC857"
+    ],
+    "decimals": 1,
+    "heading": "JPMorgan · 2025 revenue",
+    "labels": [
+      "Markets",
+      "Wealth",
+      "Lending"
+    ],
+    "prefix": "$",
+    "suffix": "bn",
+    "theme": "dark",
+    "values": [
+      78.5,
+      24.1,
+      76
+    ],
+    "width": 300
+  },
+  "spec": "bezel-charts/1",
+  "type": "donut"
+}

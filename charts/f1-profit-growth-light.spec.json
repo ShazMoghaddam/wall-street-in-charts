@@ -1,0 +1,39 @@
+{
+  "options": {
+    "color": [
+      "#D99A0E",
+      "#2F8FE0",
+      "#6E70F0",
+      "#E2508C",
+      "#EE6431"
+    ],
+    "decimals": 1,
+    "goal": 1,
+    "goalLabel": "No growth",
+    "heading": "Profit 2025 vs 2015 · times bigger",
+    "height": 300,
+    "horizontal": true,
+    "labels": [
+      "Goldman",
+      "Morgan Stanley",
+      "JPMorgan",
+      "BlackRock",
+      "State Street"
+    ],
+    "showValues": true,
+    "suffix": "×",
+    "theme": "light",
+    "values": [
+      [
+        2.82,
+        2.75,
+        2.33,
+        1.66,
+        1.49
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
