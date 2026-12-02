@@ -62,7 +62,8 @@ def build(
     charts_out = DOCS / "charts"
     if charts_out.exists():
         shutil.rmtree(charts_out)
-    shutil.copytree(ROOT / "charts", charts_out)
+    # Only the SVGs: the data snapshots (.spec.json) are for CI, not the site.
+    shutil.copytree(ROOT / "charts", charts_out, ignore=shutil.ignore_patterns("*.spec.json"))
     shutil.copy(ROOT / "assets" / "social-preview.png", DOCS / "social-preview.png")
     (DOCS / ".nojekyll").write_text("")
 

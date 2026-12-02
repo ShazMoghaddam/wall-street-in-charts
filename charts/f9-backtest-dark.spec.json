@@ -1,0 +1,56 @@
+{
+  "options": {
+    "color": [
+      "#9FA1FF"
+    ],
+    "decimals": 0,
+    "heading": "Backtest 2021-2025 · bar = model (trained to 2020), mark = what happened",
+    "height": 440,
+    "labels": [
+      "BlackRock profit",
+      "BlackRock revenue",
+      "Goldman profit",
+      "Goldman revenue",
+      "JPMorgan profit",
+      "JPMorgan revenue",
+      "Morgan Stanley profit",
+      "Morgan Stanley revenue",
+      "State Street profit",
+      "State Street revenue"
+    ],
+    "prefix": "$",
+    "series": [
+      "Model (trained to 2020)",
+      "What happened"
+    ],
+    "suffix": "bn",
+    "targets": [
+      28,
+      100,
+      73,
+      265,
+      251,
+      768,
+      65,
+      300,
+      13,
+      63
+    ],
+    "theme": "dark",
+    "values": [
+      32,
+      110,
+      77,
+      284,
+      228,
+      761,
+      75,
+      325,
+      14,
+      72
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bullet"
+}

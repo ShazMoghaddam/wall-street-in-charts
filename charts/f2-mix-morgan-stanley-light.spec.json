@@ -1,0 +1,25 @@
+{
+  "options": {
+    "centerLabel": "Revenue",
+    "color": [
+      "#E2508C",
+      "#16A884"
+    ],
+    "decimals": 1,
+    "heading": "Morgan Stanley · 2025 revenue",
+    "labels": [
+      "Markets",
+      "Wealth"
+    ],
+    "prefix": "$",
+    "suffix": "bn",
+    "theme": "light",
+    "values": [
+      33.1,
+      38.3
+    ],
+    "width": 300
+  },
+  "spec": "bezel-charts/1",
+  "type": "donut"
+}

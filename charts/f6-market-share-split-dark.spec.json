@@ -1,0 +1,27 @@
+{
+  "options": {
+    "color": [
+      "#F675A8",
+      "#5EE6C8",
+      "#FF8A5B"
+    ],
+    "decimals": 1,
+    "heading": "Of every $100 in US public company shares, the Big Three hold",
+    "labels": [
+      "BlackRock",
+      "Vanguard",
+      "State Street"
+    ],
+    "max": 100,
+    "suffix": "%",
+    "theme": "dark",
+    "values": [
+      6.9,
+      8.2,
+      3.5
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "progress"
+}

@@ -1,0 +1,33 @@
+{
+  "options": {
+    "color": [
+      "#9FA1FF",
+      "#F675A8",
+      "#5EE6C8",
+      "#FFC857",
+      "#7CC4FF"
+    ],
+    "decimals": 1,
+    "heading": "Big Three stake in the five biggest holdings · % of shares",
+    "height": 300,
+    "labels": [
+      "Nvidia",
+      "Apple",
+      "Microsoft",
+      "Amazon",
+      "Alphabet"
+    ],
+    "suffix": "%",
+    "theme": "dark",
+    "values": [
+      21.4,
+      21.7,
+      21.9,
+      18.3,
+      17.9
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "ring"
+}

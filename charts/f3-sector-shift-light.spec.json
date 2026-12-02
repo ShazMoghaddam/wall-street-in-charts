@@ -1,0 +1,55 @@
+{
+  "options": {
+    "angleLabels": true,
+    "color": [
+      "#6E70F0",
+      "#E2508C",
+      "#EE6431",
+      "#0FA3B1",
+      "#8A9A2B",
+      "#2F8FE0",
+      "#D99A0E",
+      "#5C5470",
+      "#C2417A",
+      "#8E5BD0",
+      "#16A884"
+    ],
+    "decimals": 1,
+    "heading": "Change in sector share, 2015 to 2025 · points",
+    "height": 360,
+    "labels": [
+      "Technology",
+      "Consumer discretionary",
+      "Communication",
+      "Utilities",
+      "Materials",
+      "Financials",
+      "Industrials",
+      "Energy",
+      "Real estate",
+      "Consumer staples",
+      "Health care"
+    ],
+    "showValues": true,
+    "suffix": " pts",
+    "theme": "light",
+    "values": [
+      [
+        18.7,
+        1.1,
+        0.9,
+        -0.7,
+        -1,
+        -1.4,
+        -2.2,
+        -3,
+        -3.3,
+        -4.2,
+        -4.8
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

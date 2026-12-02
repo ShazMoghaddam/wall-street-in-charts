@@ -1,0 +1,46 @@
+{
+  "options": {
+    "color": [
+      "#7CC4FF",
+      "#F675A8"
+    ],
+    "heading": "Net interest income · $bn",
+    "height": 300,
+    "horizontal": true,
+    "labels": [
+      "JPMorgan",
+      "Goldman",
+      "Morgan Stanley",
+      "State Street"
+    ],
+    "patterns": [
+      "solid",
+      "stripes"
+    ],
+    "prefix": "$",
+    "series": [
+      "2021",
+      "2023"
+    ],
+    "showValues": true,
+    "suffix": "bn",
+    "theme": "dark",
+    "values": [
+      [
+        52.3,
+        6.5,
+        8,
+        1.9
+      ],
+      [
+        89.3,
+        6.4,
+        8.2,
+        2.8
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

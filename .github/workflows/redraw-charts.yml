@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   redraw:
-    uses: ShazMoghaddam/bezel-charts/.github/workflows/redraw-charts.yml@v1.12.1
+    uses: ShazMoghaddam/bezel-charts/.github/workflows/redraw-charts.yml@v1.13.0
     permissions:
       contents: write # to commit the redrawn charts
       actions: write # to run the checks on that commit

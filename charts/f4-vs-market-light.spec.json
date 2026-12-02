@@ -1,0 +1,67 @@
+{
+  "options": {
+    "color": [
+      "#6E70F0"
+    ],
+    "decimals": 1,
+    "heading": "Big Three vs the market, 2025 · bar = Big Three, mark = market",
+    "height": 460,
+    "labels": [
+      "Technology",
+      "Financials",
+      "Health care",
+      "Industrials",
+      "Consumer discretionary",
+      "Communication",
+      "Consumer staples",
+      "Energy",
+      "Real estate",
+      "Utilities",
+      "Materials"
+    ],
+    "series": [
+      "Big Three",
+      "Market"
+    ],
+    "suffix": "%",
+    "targets": [
+      30.7,
+      13.9,
+      10.8,
+      11,
+      9.5,
+      8.7,
+      4.3,
+      3,
+      2.6,
+      2.4,
+      3.1
+    ],
+    "theme": "light",
+    "values": [
+      32.4,
+      13.4,
+      10.1,
+      10.2,
+      9.5,
+      8.7,
+      4.5,
+      3,
+      3,
+      2.7,
+      2.6
+    ],
+    "width": 760,
+    "zoneLabels": [
+      "Small",
+      "Mid",
+      "Large"
+    ],
+    "zones": [
+      5,
+      15
+    ]
+  },
+  "spec": "bezel-charts/1",
+  "type": "bullet"
+}

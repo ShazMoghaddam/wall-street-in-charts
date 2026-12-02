@@ -1,0 +1,45 @@
+{
+  "options": {
+    "color": [
+      "#7CC4FF",
+      "#F675A8"
+    ],
+    "decimals": 0,
+    "heading": "Backtest · average yearly error, 2021-2025 · %",
+    "height": 300,
+    "horizontal": true,
+    "labels": [
+      "JPMorgan",
+      "Goldman",
+      "Morgan Stanley",
+      "BlackRock",
+      "State Street"
+    ],
+    "series": [
+      "Revenue",
+      "Profit"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "dark",
+    "values": [
+      [
+        4.9,
+        12.4,
+        8,
+        10.8,
+        13.4
+      ],
+      [
+        9.2,
+        37.5,
+        27.2,
+        13.6,
+        16.6
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

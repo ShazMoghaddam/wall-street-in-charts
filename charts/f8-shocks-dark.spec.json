@@ -1,0 +1,59 @@
+{
+  "options": {
+    "color": [
+      "#9FA1FF",
+      "#FFC857",
+      "#7CC4FF",
+      "#F675A8",
+      "#FF8A5B"
+    ],
+    "decimals": 0,
+    "heading": "Profit change in each shock vs a year earlier · %",
+    "height": 340,
+    "labels": [
+      "2020 pandemic",
+      "2022 rate rises",
+      "2023 bank failures"
+    ],
+    "series": [
+      "JPMorgan",
+      "Goldman",
+      "Morgan Stanley",
+      "BlackRock",
+      "State Street"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "dark",
+    "values": [
+      [
+        -60,
+        -22,
+        60
+      ],
+      [
+        -66,
+        -48,
+        -35
+      ],
+      [
+        6,
+        -27,
+        -16
+      ],
+      [
+        -2,
+        -12,
+        0
+      ],
+      [
+        21,
+        3,
+        -3
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

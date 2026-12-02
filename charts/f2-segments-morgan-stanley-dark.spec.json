@@ -1,0 +1,83 @@
+{
+  "options": {
+    "color": [
+      "#F675A8",
+      "#5EE6C8",
+      "#7CC4FF"
+    ],
+    "heading": "Morgan Stanley · revenue by business and profit margin",
+    "height": 340,
+    "labels": [
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "line": [
+      [
+        17.4,
+        17.3,
+        16.1,
+        21.8,
+        21.8,
+        22.5,
+        25.2,
+        20.6,
+        16.8,
+        21.7,
+        23.9
+      ]
+    ],
+    "lineDecimals": 0,
+    "lineSeries": [
+      "Profit margin"
+    ],
+    "lineSuffix": "%",
+    "prefix": "$",
+    "series": [
+      "Markets",
+      "Wealth"
+    ],
+    "stacked": true,
+    "suffix": "bn",
+    "theme": "dark",
+    "values": [
+      [
+        18,
+        17.5,
+        18.8,
+        20.6,
+        20.5,
+        26.5,
+        29.8,
+        24.4,
+        23.1,
+        28.1,
+        33.1
+      ],
+      [
+        17.4,
+        17.5,
+        19.4,
+        20,
+        21.5,
+        22.8,
+        30.5,
+        29.8,
+        31.6,
+        34.3,
+        38.3
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "combo"
+}
